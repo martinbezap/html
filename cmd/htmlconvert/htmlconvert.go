@@ -132,7 +132,7 @@ func writeOpenTag(w io.Writer, name string) {
 	name = strings.ToLower(name)
 	ok := elementsMap[name]
 	if !ok {
-		fmt.Fprintf(w, "html.Element(%q, ", name)
+		fmt.Fprintf(w, "html.Elem(%q, ", name)
 		return
 	}
 	fmt.Fprintf(w, "html.%s(", strings.Title(name))
