@@ -7,7 +7,7 @@ import (
 	"html/template"
 	"io"
 
-	"github.com/mbertschler/html/attr"
+	"github.com/martinbezap/html/attr"
 )
 
 type UnsafeString string

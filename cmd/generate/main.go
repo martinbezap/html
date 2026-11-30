@@ -6,7 +6,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/mbertschler/html"
+	"github.com/martinbezap/html"
 )
 
 func main() {
