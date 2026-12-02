@@ -1,3 +1,3 @@
-module github.com/mbertschler/html
+module github.com/martinbezap/html
 
 go 1.18

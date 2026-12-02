@@ -3,8 +3,8 @@ package main
 import (
 	"fmt"
 
-	"github.com/mbertschler/html"
-	"github.com/mbertschler/html/attr"
+	"github.com/martinbezap/html"
+	"github.com/martinbezap/html/attr"
 )
 
 func main() {

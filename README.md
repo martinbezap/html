@@ -1,6 +1,6 @@
 HTML rendering library
 ========================
-![status stable](https://img.shields.io/badge/status-stable-green?style=flat-square) [![go.dev reference](https://img.shields.io/badge/go.dev-reference-007d9c?logo=go&logoColor=white&style=flat-square)](https://pkg.go.dev/github.com/mbertschler/html?tab=doc)
+![status stable](https://img.shields.io/badge/status-stable-green?style=flat-square) [![go.dev reference](https://img.shields.io/badge/go.dev-reference-007d9c?logo=go&logoColor=white&style=flat-square)](https://pkg.go.dev/github.com/martinbezap/html?tab=doc)
 
 
 HTML is a Go library for writing HTML similar to React components.
@@ -15,8 +15,8 @@ package main
 import (
 	"fmt"
 
-	"github.com/mbertschler/html"
-	"github.com/mbertschler/html/attr"
+	"github.com/martinbezap/html"
+	"github.com/martinbezap/html/attr"
 )
 
 func main() {
